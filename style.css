@@ -71,6 +71,24 @@ a:hover { text-decoration: underline; }
 }
 .langbtn[aria-pressed="true"] { color: #fff; background: var(--accent-strong); border-color: var(--accent-strong); }
 .langbtn:hover, .themebtn:hover { border-color: var(--accent); }
+/* Icon-only Telegram/Discord in the top bar — the same destinations as the
+   footer chips, reachable without scrolling. Sized to match .langbtn so the
+   controls row stays one visual group. */
+.iconbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; padding: 0;
+  background: var(--surface); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 8px;
+}
+.iconbtn:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+.iconbtn svg { width: 16px; height: 16px; fill: currentColor; display: block; }
+/* Keep a little air between the social pair and the language switcher. */
+.controls .iconbtn + .langbtn { margin-left: 6px; }
+@media (max-width: 420px) {
+  .topbar .wrap { gap: 8px; }
+  .controls { gap: 4px; }
+  .brand span { display: none; }
+}
 
 /* Hero */
 .hero { text-align: center; padding: 64px 0 40px; }
