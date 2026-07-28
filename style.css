@@ -172,6 +172,20 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: cente
 footer a { color: var(--muted); }
 footer a:hover { color: var(--accent); }
 
+/* Community links — footer on every page, plus a labelled block on Support.
+   Icons are inline SVG using currentColor so they follow the theme and need
+   no extra request. */
+.social { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: center; }
+.social a {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 15px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--muted); font-size: .9rem; line-height: 1;
+}
+.social a:hover { color: var(--accent); border-color: var(--accent); }
+.social svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+.doc .social { justify-content: flex-start; margin-top: 14px; }
+
 /* Legal / doc pages */
 .doc { padding: 40px 0 20px; }
 .doc h1 { font-size: 1.9rem; margin-bottom: 4px; }

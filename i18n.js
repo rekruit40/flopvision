@@ -75,6 +75,10 @@ const T = {
     "footer.disclaimer": "FlopVision is an educational tool for studying poker theory. It offers no gambling of any kind.",
     "footer.contact": "Contact",
     "footer.rights": "© 2026 FlopVision",
+    "social.telegram": "Telegram",
+    "social.discord": "Discord",
+    "support.community.h": "Community",
+    "support.community.p": "Prefer to chat? Find us on Telegram or Discord — questions, bug reports and feature requests are all welcome.",
 
     "priv.title": "FlopVision — Privacy Policy",
     "priv.h": "Privacy Policy",
@@ -202,6 +206,10 @@ const T = {
     "footer.disclaimer": "FlopVision — обучающий инструмент по теории покера. Никаких азартных игр.",
     "footer.contact": "Контакт",
     "footer.rights": "© 2026 FlopVision",
+    "social.telegram": "Telegram",
+    "social.discord": "Discord",
+    "support.community.h": "Сообщество",
+    "support.community.p": "Удобнее в чате? Пишите в Telegram или Discord — вопросы, баг-репорты и пожелания приветствуются.",
 
     "priv.title": "FlopVision — Политика конфиденциальности",
     "priv.h": "Политика конфиденциальности",
@@ -329,6 +337,10 @@ const T = {
     "footer.disclaimer": "FlopVision 是用于学习扑克理论的教育工具，不提供任何形式的赌博。",
     "footer.contact": "联系",
     "footer.rights": "© 2026 FlopVision",
+    "social.telegram": "Telegram",
+    "social.discord": "Discord",
+    "support.community.h": "社区",
+    "support.community.p": "更喜欢聊天？可以在 Telegram 或 Discord 找到我们——欢迎提问、报告问题和提出功能建议。",
 
     "priv.title": "FlopVision — 隐私政策",
     "priv.h": "隐私政策",
