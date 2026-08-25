@@ -34,21 +34,25 @@
       <img class="icon" src="icon.png" alt="FlopVision icon">
       <h1>FlopVision</h1>
       <p class="tag" data-i18n="hero.tag">See the flop the way solvers do. An offline poker range, equity and GTO study tool — private, fast, and made for your pocket.</p>
-      <!-- Official store badges (downloaded from Google/Apple/Huawei).
-           URLs are the canonical store listings (live once each store
-           approves the app). Each badge keeps the .disabled class — which is
-           opacity:.5 + pointer-events:none — until its store goes live; drop
-           .disabled on a badge the moment that store publishes.
+      <!-- Official store badges. URLs are the canonical store listings. Each
+           badge keeps the .disabled class — opacity:.5 + pointer-events:none —
+           until its store goes live; drop .disabled the moment that store
+           publishes, and not before: a live badge pointing at a listing nobody
+           can install from is worse than none.
            App Store: enabled 2026-08-12, 1.0 READY_FOR_SALE.
-           Google Play: still closed testing, not production — the badge stays
-           disabled until production access is granted, because a live badge
-           pointing at a listing nobody can install from is worse than none. -->
+           Google Play: production ACCESS was granted 2026-08-25 and build 14
+           is ready to promote, but the production track has no countries set
+           yet, so the public listing still answers 404. Verified by fetching
+           it. The badge is enabled the moment the release is live.
+           AppGallery: badge REMOVED 2026-08-25. Huawei refused the update and
+           would only say the app "has none-complaint content", without naming
+           an article or a location; ticket U315275. Nothing is advertised
+           whose future in that store is unknown. -->
       <div class="badges">
         <a class="badge disabled" href="https://play.google.com/store/apps/details?id=com.flopvision.app" target="_blank" rel="noopener"><img src="assets/google-play-badge.png?v=2" alt="Get it on Google Play" style="height:44px"></a>
         <a class="badge" href="https://apps.apple.com/app/id6791618674" target="_blank" rel="noopener"><img src="assets/app-store-badge.svg?v=2" alt="Download on the App Store" style="height:44px"></a>
-        <a class="badge" href="https://appgallery.huawei.com/app/C118268619" target="_blank" rel="noopener"><img src="assets/appgallery-badge.svg?v=1" alt="Explore it on AppGallery" style="height:44px"></a>
       </div>
-      <p class="badge-note" data-i18n="badges.soon">Now on the App Store and AppGallery · Google Play coming soon</p>
+      <p class="badge-note" data-i18n="badges.soon">Now on the App Store · Google Play coming soon</p>
     </section>
   </div>
 
@@ -119,7 +123,7 @@
     <section>
       <div class="cta">
         <h2 data-i18n="cta.h">Study smarter, anywhere</h2>
-        <p data-i18n="cta.p">FlopVision is out on the App Store and AppGallery. Google Play is coming.</p>
+        <p data-i18n="cta.p">FlopVision is out on the App Store. Google Play is coming.</p>
         <a class="btn" href="mailto:rekruit40@gmail.com" data-i18n="cta.btn">Contact us</a>
       </div>
     </section>
@@ -150,6 +154,6 @@
     <span data-i18n="footer.rights">© 2026 FlopVision</span>
   </div>
 </footer>
-<script src="i18n.js?v=10"></script>
+<script src="i18n.js?v=11"></script>
 </body>
 </html>
