@@ -13,7 +13,7 @@ const T = {
 
     "index.title": "FlopVision — Poker Range & GTO Study Tool",
     "hero.tag": "See the flop the way solvers do. An offline poker range, equity and GTO study tool — private, fast, and made for your pocket.",
-    "badges.soon": "Now on the App Store · Google Play coming soon",
+    "badges.soon": "Now on the App Store and Google Play",
 
     "feat.title": "What FlopVision does",
     "feat.sub": "Everything runs on your device. No account, no internet needed.",
@@ -69,7 +69,7 @@ const T = {
     "shots.ph": "Screenshot\ncoming soon",
 
     "cta.h": "Study smarter, anywhere",
-    "cta.p": "FlopVision is out on the App Store. Google Play is coming.",
+    "cta.p": "FlopVision is out on the App Store and Google Play.",
     "cta.btn": "Contact us",
 
     "footer.disclaimer": "FlopVision is an educational tool for studying poker theory. It offers no gambling of any kind.",
@@ -144,7 +144,7 @@ const T = {
 
     "index.title": "FlopVision — покерный тренажёр диапазонов и GTO",
     "hero.tag": "Смотри на флоп глазами солвера. Офлайн-инструмент для диапазонов, эквити и GTO — приватно, быстро и всегда в кармане.",
-    "badges.soon": "Уже в App Store · Google Play — скоро",
+    "badges.soon": "Уже в App Store и Google Play",
 
     "feat.title": "Что умеет FlopVision",
     "feat.sub": "Всё считается на устройстве. Без аккаунта и без интернета.",
@@ -200,7 +200,7 @@ const T = {
     "shots.ph": "Скриншот\nскоро",
 
     "cta.h": "Учись эффективнее, где угодно",
-    "cta.p": "FlopVision уже в App Store. Google Play — скоро.",
+    "cta.p": "FlopVision уже в App Store и Google Play.",
     "cta.btn": "Связаться с нами",
 
     "footer.disclaimer": "FlopVision — обучающий инструмент по теории покера. Никаких азартных игр.",
@@ -275,7 +275,7 @@ const T = {
 
     "index.title": "FlopVision — 扑克范围与 GTO 学习工具",
     "hero.tag": "像求解器一样看翻牌。离线的扑克范围、胜率与 GTO 学习工具——私密、快速，装进口袋。",
-    "badges.soon": "已上架 App Store · Google Play 即将上线",
+    "badges.soon": "已上架 App Store 与 Google Play",
 
     "feat.title": "FlopVision 能做什么",
     "feat.sub": "全部在你的设备上运行。无需账号，无需联网。",
@@ -331,7 +331,7 @@ const T = {
     "shots.ph": "截图\n即将上线",
 
     "cta.h": "随时随地更聪明地学习",
-    "cta.p": "FlopVision 已在 App Store 上线，Google Play 即将推出。",
+    "cta.p": "FlopVision 已在 App Store 与 Google Play 上线。",
     "cta.btn": "联系我们",
 
     "footer.disclaimer": "FlopVision 是用于学习扑克理论的教育工具，不提供任何形式的赌博。",
