@@ -1,0 +1,22 @@
+# FlopVision
+
+> FlopVision is an offline poker study app for iOS and Android: range editor, board breakdown, equity calculator, precomputed GTO solver strategies, a trainer and a Leak Map. Everything runs on the device — no account, no internet, no tracking, no ads. It is an educational tool for poker theory; it offers no real-money gambling and has no connection to poker sites.
+
+## Features
+- Range editor: weighted 13×13 matrix, standard notation, saved-range library
+- Board breakdown: how a range hits any flop, turn or river (made hands and draws)
+- Equity: hand vs range and range vs range, computed locally
+- GTO viewer: precomputed solver solutions with per-combo action frequencies
+- Trainer: quiz on solver-correct flop decisions
+- Leak Map: turns trainer mistakes into weak themes to re-drill
+- Languages: English, Russian, Chinese
+
+## Links
+- [Website](https://flopvision.app/)
+- [App Store](https://apps.apple.com/app/id6791618674)
+- [Google Play](https://play.google.com/store/apps/details?id=com.flopvision.app)
+- [Support](https://flopvision.app/support.html)
+- [Privacy policy](https://flopvision.app/privacy.html)
+- [Terms of use](https://flopvision.app/terms.html)
+- [Telegram](https://t.me/flopvisionsolver)
+- [Discord](https://discord.gg/9NX5VX8Zm6)
