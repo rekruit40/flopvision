@@ -9,6 +9,7 @@ const T = {
     "nav.privacy": "Privacy",
     "nav.terms": "Terms",
     "nav.support": "Support",
+    "nav.learn": "Learn",
     "theme.toggle": "Theme",
 
     "index.title": "FlopVision — Poker Range & GTO Study Tool",
@@ -142,6 +143,7 @@ const T = {
     "nav.privacy": "Конфиденциальность",
     "nav.terms": "Условия",
     "nav.support": "Поддержка",
+    "nav.learn": "Обучение",
     "theme.toggle": "Тема",
 
     "index.title": "FlopVision — покерный тренажёр диапазонов и GTO",
@@ -275,6 +277,7 @@ const T = {
     "nav.privacy": "隐私",
     "nav.terms": "条款",
     "nav.support": "支持",
+    "nav.learn": "学习",
     "theme.toggle": "主题",
 
     "index.title": "FlopVision — 扑克范围与 GTO 学习工具",
@@ -405,7 +408,11 @@ const T = {
 };
 
 (function () {
+  // English-only content pages (Learn) opt out of switching: <html data-en-only>.
+  const EN_ONLY = document.documentElement.hasAttribute("data-en-only");
+
   function pickInitialLang() {
+    if (EN_ONLY) return "en";
     const saved = localStorage.getItem("fv_lang");
     if (saved && T[saved]) return saved;
     const n = (navigator.language || "en").toLowerCase();
@@ -432,7 +439,7 @@ const T = {
     document.querySelectorAll("[data-lang]").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
     });
-    localStorage.setItem("fv_lang", lang);
+    if (!EN_ONLY) localStorage.setItem("fv_lang", lang);
   }
 
   function applyTheme(theme) {

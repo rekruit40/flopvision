@@ -11,6 +11,13 @@
 - Leak Map: turns trainer mistakes into weak themes to re-drill
 - Languages: English, Russian, Chinese
 
+## Learn (free cheat sheets, exact numbers)
+- [Poker odds chart: outs and the rule of 4 and 2](https://flopvision.app/poker-odds-chart.html)
+- [Pot odds chart: equity needed to call, MDF, bluff math](https://flopvision.app/pot-odds-chart.html)
+- [Preflop equity cheat sheet](https://flopvision.app/preflop-equity-chart.html)
+- [Poker probabilities](https://flopvision.app/poker-probabilities.html)
+- [How to play against limpers](https://flopvision.app/how-to-play-against-limpers.html)
+
 ## Links
 - [Website](https://flopvision.app/)
 - [App Store](https://apps.apple.com/app/id6791618674)
