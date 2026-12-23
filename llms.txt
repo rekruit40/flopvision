@@ -9,6 +9,9 @@
 - GTO viewer: precomputed solver solutions with per-combo action frequencies
 - Trainer: quiz on solver-correct flop decisions
 - Leak Map: turns trainer mistakes into weak themes to re-drill
+- Daily streak: daily trainer goal (5 or 10 hands) with a streak counter
+- Reminders: optional local notification, at most once a day, only while a streak is active
+- Share as image: export a range or an equity result as a picture card
 - Languages: English, Russian, Chinese
 
 ## Learn (free cheat sheets, exact numbers)
