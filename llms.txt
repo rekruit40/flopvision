@@ -16,6 +16,7 @@
 - [Pot odds chart: equity needed to call, MDF, bluff math](https://flopvision.app/pot-odds-chart.html)
 - [Preflop equity cheat sheet](https://flopvision.app/preflop-equity-chart.html)
 - [Poker probabilities](https://flopvision.app/poker-probabilities.html)
+- [Pot odds calculator](https://flopvision.app/pot-odds-calculator.html): interactive, exact outs math
 - [How to play against limpers](https://flopvision.app/how-to-play-against-limpers.html)
 
 ## Links
