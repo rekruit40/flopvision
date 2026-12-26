@@ -5,6 +5,16 @@
 
 const T = {
   en: {
+    "duel.title": "FlopVision — Duel",
+    "duel.h": "You are challenged to a duel",
+    "duel.intro": "The same 10 poker hands for both of you. Closer to GTO wins; on equal points, the faster one does.",
+    "duel.open": "Open in FlopVision",
+    "duel.noapp": "No app yet? Install it, then open this link again or enter the code on the Duel tab.",
+    "duel.copy": "Copy the code",
+    "duel.copied": "Copied",
+    "duel.missing": "This link has no duel code. Ask your friend to send it again.",
+    "duel.note": "A study tool: no money, no chips, no account.",
+
     "nav.features": "Features",
     "nav.privacy": "Privacy",
     "nav.terms": "Terms",
@@ -145,6 +155,16 @@ const T = {
   },
 
   ru: {
+    "duel.title": "FlopVision — Дуэль",
+    "duel.h": "Вас вызвали на дуэль",
+    "duel.intro": "Одни и те же 10 раздач для вас обоих. Побеждает тот, кто ближе к GTO, а при равных очках тот, кто быстрее.",
+    "duel.open": "Открыть в FlopVision",
+    "duel.noapp": "Ещё нет приложения? Установите его и снова откройте эту ссылку или введите код на вкладке «Дуэль».",
+    "duel.copy": "Скопировать код",
+    "duel.copied": "Скопировано",
+    "duel.missing": "В этой ссылке нет кода дуэли. Попросите друга отправить её ещё раз.",
+    "duel.note": "Учебный инструмент: без денег, фишек и регистрации.",
+
     "nav.features": "Возможности",
     "nav.privacy": "Конфиденциальность",
     "nav.terms": "Условия",
@@ -285,6 +305,16 @@ const T = {
   },
 
   zh: {
+    "duel.title": "FlopVision — 对决",
+    "duel.h": "你收到了对决挑战",
+    "duel.intro": "同样的 10 手牌，更接近 GTO 者获胜；得分相同则更快者获胜。",
+    "duel.open": "在 FlopVision 中打开",
+    "duel.noapp": "还没有应用？安装后重新打开此链接，或在“对决”页输入代码。",
+    "duel.copy": "复制代码",
+    "duel.copied": "已复制",
+    "duel.missing": "此链接没有对决代码，请让好友重新发送。",
+    "duel.note": "学习工具：无金钱、无筹码、无需账号。",
+
     "nav.features": "功能",
     "nav.privacy": "隐私",
     "nav.terms": "条款",
