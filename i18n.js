@@ -39,6 +39,10 @@ const T = {
     "feat.gto.p": "Rake-adjusted solver solutions for single-raised and 3-bet pots, with per-combo action frequencies.",
     "feat.trainer.h": "Trainer",
     "feat.trainer.p": "Quiz yourself on solver-correct flop decisions, hand after hand.",
+    "feat.duel.h": "Duel a friend",
+    "feat.duel.p": "Send a link and play the same 10 hands. Closer to GTO wins; on equal points, the faster one does. New in 1.0.8: Android first, iPhone soon.",
+    "feat.bot.h": "Play the computer",
+    "feat.bot.p": "No friend around? Take on a novice, a regular or an expert. Works offline, with no chips and no stakes.",
     "feat.leak.h": "Leak Map",
     "feat.leak.p": "Turns your trainer mistakes into weak themes — by spot, street and texture — that you can re-deal and drill.",
     "feat.streak.h": "Daily streak",
@@ -100,7 +104,7 @@ const T = {
 
     "priv.title": "FlopVision — Privacy Policy",
     "priv.h": "Privacy Policy",
-    "priv.date": "Effective date: December 24, 2026",
+    "priv.date": "Effective date: December 26, 2026",
     "priv.who.h": "Who we are",
     "priv.who.p": "This app is developed and published by FlopVision. FlopVision is the developer and the data controller responsible for this app and this Privacy Policy. You can reach us at rekruit40@gmail.com.",
     "priv.sum.h": "Summary",
@@ -110,7 +114,7 @@ const T = {
     "priv.subs.h": "Subscriptions and purchases",
     "priv.subs.p": "If you buy an optional Pro subscription, payment is processed entirely by the app store. We never see your name, payment details or address. To validate subscription status the app uses RevenueCat, which receives an anonymous app-generated identifier and store purchase tokens; this data cannot be used by us to identify you. RevenueCat's privacy policy: revenuecat.com/privacy.",
     "priv.perm.h": "Permissions",
-    "priv.perm.p": "FlopVision requests no sensitive permissions: no location, contacts, camera, or storage access beyond its own sandbox. The only optional permission is notifications — asked only if you turn on daily practice reminders. Reminders are scheduled on your device; no push server is involved. When you share an image, it is created on your device and sent only where you choose.",
+    "priv.perm.p": "FlopVision requests no sensitive permissions: no location, contacts, camera, or storage access beyond its own sandbox. The only optional permission is notifications — asked only if you turn on daily practice reminders. Reminders are scheduled on your device; no push server is involved. When you share an image, it is created on your device and sent only where you choose. A duel link works the same way: you send it yourself, and it carries only the set of hands, your ten marks and your time — no name and no contacts.",
     "priv.child.h": "Children",
     "priv.child.p": "FlopVision is an educational strategy tool that contains poker themes and is not directed at children. It offers no real-money gambling.",
     "priv.web.h": "This website",
@@ -152,6 +156,8 @@ const T = {
     "support.a3": "Core features are free. An optional Pro subscription unlocks extra spots, deeper breakdowns and unlimited trainer hands. Manage or cancel it in your app-store account.",
     "support.q4": "How do I restore a purchase?",
     "support.a4": "Open the app and use \"Restore purchases\" on the Pro screen; purchases are tied to your store account.",
+    "support.q5": "How do duels work?",
+    "support.a5": "On the Duel tab, tap “Challenge a friend”, play 10 hands and send the link. Your friend plays the same hands and sends the result back; open their link to see who won. Free users can start 3 duels a day, and accepting a challenge is always free. Needs version 1.0.8: Android first, iPhone soon.",
     "support.back": "Back to home"
   },
 
@@ -190,6 +196,10 @@ const T = {
     "feat.gto.p": "Решения солвера с учётом рейка для single-raised и 3-бет потов, с частотами действий по каждому комбо.",
     "feat.trainer.h": "Тренажёр",
     "feat.trainer.p": "Проверяй себя на GTO-верных решениях на флопе, рука за рукой.",
+    "feat.duel.h": "Дуэль с другом",
+    "feat.duel.p": "Отправь ссылку и сыграйте одни и те же 10 раздач. Побеждает тот, кто ближе к GTO, а при равных очках тот, кто быстрее. Новое в 1.0.8: сначала на Android, скоро на iPhone.",
+    "feat.bot.h": "Дуэль с компьютером",
+    "feat.bot.p": "Нет друга рядом? Сразись с новичком, любителем или профи. Работает без интернета, без фишек и ставок.",
     "feat.leak.h": "Карта ликов",
     "feat.leak.p": "Превращает ошибки тренажёра в слабые темы — по споту, улице и текстуре — которые можно пересдать и отработать.",
     "feat.streak.h": "Серия дней",
@@ -251,7 +261,7 @@ const T = {
 
     "priv.title": "FlopVision — Политика конфиденциальности",
     "priv.h": "Политика конфиденциальности",
-    "priv.date": "Дата вступления в силу: 24 декабря 2026",
+    "priv.date": "Дата вступления в силу: 26 декабря 2026",
     "priv.who.h": "Кто мы",
     "priv.who.p": "Это приложение разрабатывается и издаётся FlopVision. FlopVision является разработчиком и контроллером данных, ответственным за это приложение и за настоящую Политику конфиденциальности. Связаться с нами: rekruit40@gmail.com.",
     "priv.sum.h": "Кратко",
@@ -261,7 +271,7 @@ const T = {
     "priv.subs.h": "Подписки и покупки",
     "priv.subs.p": "Если вы оформляете необязательную подписку Pro, оплату полностью проводит магазин приложений. Мы не видим ваше имя, платёжные данные и адрес. Для проверки статуса подписки приложение использует RevenueCat, который получает анонимный идентификатор и токены покупок магазина; по этим данным мы не можем вас опознать. Политика RevenueCat: revenuecat.com/privacy.",
     "priv.perm.h": "Разрешения",
-    "priv.perm.p": "FlopVision не запрашивает чувствительных разрешений: ни геолокации, ни контактов, ни камеры, ни доступа к хранилищу вне своей песочницы. Единственное необязательное разрешение — уведомления: оно запрашивается, только если ты сам включаешь ежедневные напоминания. Напоминания планируются на устройстве, push-сервер не используется. Картинка, которой ты делишься, создаётся на устройстве и отправляется только туда, куда выберешь ты.",
+    "priv.perm.p": "FlopVision не запрашивает чувствительных разрешений: ни геолокации, ни контактов, ни камеры, ни доступа к хранилищу вне своей песочницы. Единственное необязательное разрешение — уведомления: оно запрашивается, только если ты сам включаешь ежедневные напоминания. Напоминания планируются на устройстве, push-сервер не используется. Картинка, которой ты делишься, создаётся на устройстве и отправляется только туда, куда выберешь ты. Ссылка на дуэль работает так же: ты отправляешь её сам, и в ней только набор раздач, десять оценок и время, без имени и контактов.",
     "priv.child.h": "Дети",
     "priv.child.p": "FlopVision — обучающий инструмент со стратегической покерной тематикой, не предназначенный для детей. Никаких игр на реальные деньги.",
     "priv.web.h": "Этот сайт",
@@ -303,6 +313,8 @@ const T = {
     "support.a3": "Основные функции бесплатны. Необязательная подписка Pro открывает дополнительные споты, глубокий разбор и безлимитный тренажёр. Управлять и отменять — в аккаунте магазина.",
     "support.q4": "Как восстановить покупку?",
     "support.a4": "Откройте приложение и нажмите «Восстановить покупки» на экране Pro; покупки привязаны к аккаунту магазина.",
+    "support.q5": "Как работают дуэли?",
+    "support.a5": "На вкладке «Дуэль» нажми «Вызвать друга», сыграй 10 раздач и отправь ссылку. Друг сыграет те же раздачи и пришлёт результат: открой его ссылку и узнаешь, кто победил. Бесплатно можно начать 3 дуэли в день, принимать вызовы можно всегда. Нужна версия 1.0.8: сначала на Android, скоро на iPhone.",
     "support.back": "На главную"
   },
 
@@ -341,6 +353,10 @@ const T = {
     "feat.gto.p": "考虑抽水的求解器方案，涵盖单加注与 3-bet 底池，含每个组合的行动频率。",
     "feat.trainer.h": "训练器",
     "feat.trainer.p": "一手接一手地测试你在翻牌的 GTO 正确决策。",
+    "feat.duel.h": "与好友对决",
+    "feat.duel.p": "发送链接，一起玩同样的 10 手牌。更接近 GTO 者获胜；得分相同则更快者获胜。1.0.8 新功能：Android 率先推出，iPhone 即将上线。",
+    "feat.bot.h": "与电脑对战",
+    "feat.bot.p": "身边没有好友？挑战新手、常客或高手。离线可玩，无筹码、无赌注。",
     "feat.leak.h": "漏洞图",
     "feat.leak.p": "把训练器中的失误归类为薄弱主题——按场景、街道与牌面结构——可重新发牌并反复练习。",
     "feat.streak.h": "每日连续打卡",
@@ -402,7 +418,7 @@ const T = {
 
     "priv.title": "FlopVision — 隐私政策",
     "priv.h": "隐私政策",
-    "priv.date": "生效日期：2026年12月24日",
+    "priv.date": "生效日期：2026年12月26日",
     "priv.who.h": "我们是谁",
     "priv.who.p": "本应用由 FlopVision 开发和发布。FlopVision 是负责本应用及本隐私政策的开发者和数据控制者。你可以通过 rekruit40@gmail.com 与我们联系。",
     "priv.sum.h": "摘要",
@@ -412,7 +428,7 @@ const T = {
     "priv.subs.h": "订阅与购买",
     "priv.subs.p": "如果你购买可选的 Pro 订阅，付款完全由应用商店处理。我们绝不会看到你的姓名、支付信息或地址。为验证订阅状态，应用使用 RevenueCat，它会收到一个匿名的应用生成标识符和商店购买凭证；我们无法用这些数据识别你。RevenueCat 隐私政策：revenuecat.com/privacy。",
     "priv.perm.h": "权限",
-    "priv.perm.p": "FlopVision 不请求任何敏感权限：无定位、通讯录、相机，也不访问其沙盒之外的存储。唯一的可选权限是通知——仅在你开启每日练习提醒时才会请求。提醒在你的设备上安排，不涉及任何推送服务器。你分享的图片在设备上生成，只发送到你选择的地方。",
+    "priv.perm.p": "FlopVision 不请求任何敏感权限：无定位、通讯录、相机，也不访问其沙盒之外的存储。唯一的可选权限是通知——仅在你开启每日练习提醒时才会请求。提醒在你的设备上安排，不涉及任何推送服务器。你分享的图片在设备上生成，只发送到你选择的地方。 对决链接也是如此：由你自己发送，仅包含牌局、十个评分和用时，不含姓名或联系人。",
     "priv.child.h": "儿童",
     "priv.child.p": "FlopVision 是含扑克主题的教育策略工具，并非面向儿童，也不提供任何真钱赌博。",
     "priv.web.h": "本网站",
@@ -454,6 +470,8 @@ const T = {
     "support.a3": "核心功能免费。可选的 Pro 订阅解锁更多场景、更深入的分解和无限训练手数。请在你的应用商店账号中管理或取消。",
     "support.q4": "如何恢复购买？",
     "support.a4": "打开应用，在 Pro 页面使用“恢复购买”；购买与你的商店账号绑定。",
+    "support.q5": "对决怎么玩？",
+    "support.a5": "在“对决”页点击“挑战好友”，完成 10 手牌并发送链接。好友玩同样的牌后把结果发回，打开对方的链接即可看到胜负。免费用户每天可发起 3 次对决，接受挑战始终免费。需要 1.0.8 版本：Android 率先推出，iPhone 即将上线。",
     "support.back": "返回首页"
   }
 };

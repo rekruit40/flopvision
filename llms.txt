@@ -8,6 +8,7 @@
 - Equity: hand vs range and range vs range, computed locally
 - GTO viewer: precomputed solver solutions with per-combo action frequencies
 - Trainer: quiz on solver-correct flop decisions
+- Duel (version 1.0.8, Android first, iPhone soon): play the same 10 hands as a friend via a link, or against the computer at three levels; scored by closeness to GTO, ties broken by time; no chips, no stakes
 - Leak Map: turns trainer mistakes into weak themes to re-drill
 - Daily streak: daily trainer goal (5 or 10 hands) with a streak counter
 - Reminders: optional local notification, at most once a day, only while a streak is active
