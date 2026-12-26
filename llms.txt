@@ -1,6 +1,6 @@
 # FlopVision
 
-> FlopVision is an offline poker study app for iOS and Android: range editor, board breakdown, equity calculator, precomputed GTO solver strategies, a trainer and a Leak Map. Everything runs on the device — no account, no internet, no tracking, no ads. It is an educational tool for poker theory; it offers no real-money gambling and has no connection to poker sites.
+> FlopVision is an offline poker study app for iOS and Android: range editor, board breakdown, equity calculator, precomputed GTO solver strategies, a trainer and a Leak Map. All calculations run on the device — no account, no tracking, no ads; only optional AI answers use the internet. It is an educational tool for poker theory; it offers no real-money gambling and has no connection to poker sites.
 
 ## Features
 - Range editor: weighted 13×13 matrix, standard notation, saved-range library
