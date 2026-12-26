@@ -43,7 +43,7 @@
 }
 </script>
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <header class="topbar">
@@ -109,22 +109,41 @@
   </div>
 
   <div class="wrap">
+    <div class="demo">
+      <video id="demo" width="1280" height="600" autoplay muted loop playsinline preload="metadata" poster="assets/demo/demo.jpg?v=1" aria-label="FlopVision in action: building a range, equity, a duel hand and its result"><source src="assets/demo/demo.mp4?v=1" type="video/mp4"></video>
+      <button id="demoBtn" type="button" aria-label="Pause / play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button>
+    </div>
+  </div>
+
+  <div class="wrap">
     <section>
       <h2 class="section-title" data-i18n="feat.title">What FlopVision does</h2>
       <p class="section-sub" data-i18n="feat.sub">Everything runs on your device. No account, no internet needed.</p>
       <div class="features">
-        <div class="feature"><span class="fi">▦</span><h3 data-i18n="feat.range.h">Range editor</h3><p data-i18n="feat.range.p">Weighted 13×13 matrix with standard notation and a saved-range library.</p></div>
-        <div class="feature"><span class="fi">◑</span><h3 data-i18n="feat.breakdown.h">Board breakdown</h3><p data-i18n="feat.breakdown.p">See how ranges hit any flop, turn or river — made hands and draws.</p></div>
-        <div class="feature"><span class="fi">%</span><h3 data-i18n="feat.equity.h">Instant equity</h3><p data-i18n="feat.equity.p">Hand vs range and range vs range, computed locally in milliseconds.</p></div>
-        <div class="feature"><span class="fi">♠</span><h3 data-i18n="feat.gto.h">GTO viewer</h3><p data-i18n="feat.gto.p">Precomputed solver solutions with per-combo action frequencies.</p></div>
-        <div class="feature"><span class="fi">✓</span><h3 data-i18n="feat.trainer.h">Trainer</h3><p data-i18n="feat.trainer.p">Quiz yourself on solver-correct flop decisions, hand after hand.</p></div>
-        <div class="feature"><span class="fi">⚔</span><h3 data-i18n="feat.duel.h">Duel a friend</h3><p data-i18n="feat.duel.p">Send a link and play the same 10 hands. Closer to GTO wins; on equal points, the faster one does. New in 1.0.8: Android first, iPhone soon.</p></div>
-        <div class="feature"><span class="fi">⚙</span><h3 data-i18n="feat.bot.h">Play the computer</h3><p data-i18n="feat.bot.p">No friend around? Take on a novice, a regular or an expert. Works offline, with no chips and no stakes.</p></div>
-        <div class="feature"><span class="fi">◎</span><h3 data-i18n="feat.leak.h">Leak Map</h3><p data-i18n="feat.leak.p">Turns your trainer mistakes into weak themes you can spot and re-drill.</p></div>
-        <div class="feature"><span class="fi">↗</span><h3 data-i18n="feat.streak.h">Daily streak</h3><p data-i18n="feat.streak.p">Set a daily trainer goal of 5 or 10 hands and keep your streak alive day after day.</p></div>
-        <div class="feature"><span class="fi">◷</span><h3 data-i18n="feat.remind.h">Gentle reminders</h3><p data-i18n="feat.remind.p">Opt-in, once a day and only while you have a streak to protect. Scheduled on the device, never from a server.</p></div>
-        <div class="feature"><span class="fi">⇪</span><h3 data-i18n="feat.share.h">Share as image</h3><p data-i18n="feat.share.p">Turn a range or an equity result into a clean card and send it to friends or your study group.</p></div>
-        <div class="feature"><span class="fi">⛆</span><h3 data-i18n="feat.offline.h">Private &amp; offline</h3><p data-i18n="feat.offline.p">No tracking, no ads, no servers. Your study stays on your phone.</p></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/duel.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><span class="new" data-i18n="feat.new">New</span><h3 data-i18n="feat.duel.h">Duel a friend</h3><div class="fx"><p data-i18n="feat.duel.p">Send a link and play the same 10 hands. Closer to GTO wins; on equal points, the faster one does. New in 1.0.8: Android first, iPhone soon.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/bot.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><span class="new" data-i18n="feat.new">New</span><h3 data-i18n="feat.bot.h">Play the computer</h3><div class="fx"><p data-i18n="feat.bot.p">No friend around? Take on a novice, a regular or an expert. Works offline, with no chips and no stakes.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/trainer.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.trainer.h">Trainer</h3><div class="fx"><p data-i18n="feat.trainer.p">Quiz yourself on solver-correct flop decisions, hand after hand.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/gto.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.gto.h">GTO viewer</h3><div class="fx"><p data-i18n="feat.gto.p">Precomputed solver solutions with per-combo action frequencies.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/range.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.range.h">Range editor</h3><div class="fx"><p data-i18n="feat.range.p">Weighted 13×13 matrix with standard notation and a saved-range library.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/equity.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.equity.h">Instant equity</h3><div class="fx"><p data-i18n="feat.equity.p">Hand vs range and range vs range, computed locally in milliseconds.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/breakdown.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.breakdown.h">Board breakdown</h3><div class="fx"><p data-i18n="feat.breakdown.p">See how ranges hit any flop, turn or river — made hands and draws.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/leak.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.leak.h">Leak Map</h3><div class="fx"><p data-i18n="feat.leak.p">Turns your trainer mistakes into weak themes you can spot and re-drill.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/streak.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.streak.h">Daily streak</h3><div class="fx"><p data-i18n="feat.streak.p">Set a daily trainer goal of 5 or 10 hands and keep your streak alive day after day.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/remind.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.remind.h">Gentle reminders</h3><div class="fx"><p data-i18n="feat.remind.p">Opt-in, once a day and only while you have a streak to protect. Scheduled on the device, never from a server.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/share.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.share.h">Share as image</h3><div class="fx"><p data-i18n="feat.share.p">Turn a range or an equity result into a clean card and send it to friends or your study group.</p></div></div></div>
+        <div class="feature" tabindex="0"><img src="assets/feat/offline.jpg?v=1" alt="" width="880" height="380" loading="lazy">
+          <div class="ft"><h3 data-i18n="feat.offline.h">Private &amp; offline</h3><div class="fx"><p data-i18n="feat.offline.p">No tracking, no ads, no servers. Your study stays on your phone.</p></div></div></div>
       </div>
     </section>
 
@@ -212,7 +231,17 @@
     <span data-i18n="footer.rights">© 2026 FlopVision</span>
   </div>
 </footer>
-<script src="i18n.js?v=18"></script>
+<script src="i18n.js?v=19"></script>
 <script data-goatcounter="https://flopvision.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  var v = document.getElementById("demo"), b = document.getElementById("demoBtn");
+  function paint() { b.classList.toggle("paused", v.paused); }
+  b.onclick = function () { v.paused ? v.play() : v.pause(); };
+  v.onplay = v.onpause = paint;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.removeAttribute("autoplay"); v.pause(); }
+  paint();
+})();
+</script>
 </body>
 </html>

@@ -106,13 +106,39 @@ h2.section-title { font-size: 1.5rem; margin-bottom: 8px; text-align: center; le
 
 /* Feature grid */
 .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+/* A card is a screenshot with its title; hovering, focusing or (on a touch screen) always, the text shows too. */
 .feature {
-  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
-  padding: 20px; box-shadow: 0 2px 10px var(--shadow);
+  position: relative; overflow: hidden; height: 190px; background: #0f1714;
+  border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 2px 10px var(--shadow);
+  transition: transform .25s, border-color .25s;
 }
-.feature .fi { font-size: 1.4rem; margin-bottom: 8px; display: block; color: var(--accent); }
-.feature h3 { font-size: 1.05rem; margin-bottom: 6px; }
-.feature p { color: var(--muted); font-size: .95rem; }
+.feature img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; opacity: .8; transition: opacity .3s, transform .5s; }
+.feature .ft { position: absolute; inset: auto 0 0; padding: 40px 18px 14px; background: linear-gradient(transparent, #0b1310 40px); }
+.feature h3 { font-size: 1.05rem; color: #eef5f0; }
+.feature .fx { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s; }
+.feature p { overflow: hidden; color: #a9bbb1; font-size: .93rem; line-height: 1.5; opacity: 0; transition: opacity .3s; }
+.feature .new { position: absolute; top: 41px; right: 16px; padding: 2px 10px; border-radius: 20px; background: #37b579; color: #06130c; font-size: .75rem; font-weight: 700; }
+.feature:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.feature:hover, .feature:focus { border-color: var(--accent); transform: translateY(-2px); }
+@media (hover: hover) { .feature:hover img, .feature:focus img { opacity: .5; transform: scale(1.03); } }
+.feature:hover .fx, .feature:focus .fx { grid-template-rows: 1fr; }
+.feature:hover p, .feature:focus p { opacity: 1; }
+@media (hover: none) {
+  .feature { height: auto; }
+  .feature img { height: auto; }
+  .feature .ft { position: relative; margin-top: -24%; }
+  .feature .fx { grid-template-rows: 1fr; }
+  .feature p { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .feature, .feature * { transition: none; } }
+
+/* Looping product demo under the store badges. */
+.demo { position: relative; margin: 4px 0 20px; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; background: #0c1411; box-shadow: 0 16px 50px var(--shadow); }
+.demo video { display: block; width: 100%; height: auto; }
+.demo button { position: absolute; right: 12px; bottom: 12px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: #ffffffd0; cursor: pointer; padding: 7px; }
+.demo svg { display: block; fill: #0c1411; }
+.demo .pl, .demo .paused .pa { display: none; }
+.demo .paused .pl { display: inline; }
 
 /* How-to steps */
 .steps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
