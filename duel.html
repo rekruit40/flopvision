@@ -62,7 +62,6 @@
   <div id="duelReady" class="duel" hidden>
     <p><a class="btn" id="duelOpen" href="#" data-i18n="duel.open">Open in FlopVision</a></p>
     <p class="muted" data-i18n="duel.noapp">No app yet? Install it, then open this link again or enter the code on the Duel tab.</p>
-    <p class="muted" id="duelIos" hidden data-i18n="duel.ios">On iPhone, duels arrive with version 1.0.8, coming soon. Keep the code until then.</p>
     <p id="duelCode" style="font-family:ui-monospace,Menlo,monospace;font-size:1.35rem;letter-spacing:1px;user-select:all"></p>
     <p><button class="btn" id="duelCopy" type="button" data-i18n="duel.copy">Copy the code</button></p>
     <p class="muted" id="duelCopied" role="status" hidden data-i18n="duel.copied">Copied</p>
@@ -99,7 +98,7 @@
     <span data-i18n="footer.rights">© 2026 FlopVision</span>
   </div>
 </footer>
-<script src="i18n.js?v=21"></script>
+<script src="i18n.js?v=22"></script>
 <script>
 // The code lives after "#", so it never reaches a server or the statistics.
 (function () {
@@ -109,9 +108,6 @@
     show("duelReady", !!m);
     show("duelMissing", !m);
     show("duelCopied", false);
-    // Until 1.0.8 is on the App Store. iPadOS calls itself a Mac.
-    show("duelIos", /iPhone|iPad|iPod/.test(navigator.userAgent) ||
-      (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1));
     if (!m) return;
     const code = m.slice(1).join("-").toUpperCase();
     document.getElementById("duelCode").textContent = code;
