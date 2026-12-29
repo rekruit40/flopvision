@@ -6,6 +6,12 @@
 <title>Poker Cheat Sheet for Beginners: Hands, Odds and 6 Mistakes | FlopVision</title>
 <meta name="description" content="Free one-page poker cheat sheet: hand rankings, draw odds, pot odds, all-in matchups and 6 beginner mistakes. Print it or save it as a PDF, no email needed.">
 <link rel="canonical" href="https://flopvision.app/poker-cheat-sheet.html">
+<link rel="alternate" hreflang="en" href="https://flopvision.app/poker-cheat-sheet.html">
+<link rel="alternate" hreflang="ru" href="https://flopvision.app/poker-cheat-sheet-ru.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://flopvision.app/poker-cheat-sheet-zh.html">
+<link rel="alternate" hreflang="de" href="https://flopvision.app/poker-cheat-sheet-de.html">
+<link rel="alternate" hreflang="fr" href="https://flopvision.app/poker-cheat-sheet-fr.html">
+<link rel="alternate" hreflang="x-default" href="https://flopvision.app/poker-cheat-sheet.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FlopVision">
 <meta property="og:title" content="Poker Cheat Sheet for Beginners: Hands, Odds and 6 Mistakes">
@@ -133,6 +139,8 @@
 .onlyprint{display:none}
 .sheet .wide{grid-column:1/-1}
 .sheet h2{margin-bottom:4px}
+.sheet .tbl th.n{white-space:normal}
+.sheet .tbl th,.sheet .tbl td{padding-left:8px;padding-right:8px}
 .red{color:#d8404f}
 .cards{white-space:nowrap;letter-spacing:.04em}
 .doc ul.mist{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -151,24 +159,25 @@
  h1{font-size:20px!important;margin:0 0 2px!important} h2{font-size:13px!important;margin:0 0 2px!important}
  p{margin:2px 0!important} .sheet section{margin:8px 0 0} .sheet~*{display:none!important} .onlyprint{display:block}
  .sheet{grid-template-columns:1fr 1fr;gap:0 20px} .doc ul.mist{grid-template-columns:1fr 1fr 1fr;gap:6px;margin:4px 0}
- .tbl{font-size:10px} .tbl th,.tbl td{padding:2px 5px} .tblwrap{margin:3px 0 6px}
+ .tbl{font-size:9.5px;line-height:1.25} .sheet .tbl th,.sheet .tbl td{padding:1.5px 5px} .tblwrap{margin:2px 0 4px}
  .mist li{padding:6px 8px} .mist .big{font-size:14px}
 }
 </style>
 <h1>Poker Cheat Sheet for Beginners</h1>
 <p class="muted">Texas Hold'em on one page: which hand wins, how often draws come in, when a call pays off. Exact numbers, free, no email.</p>
+<p class="noprint"><b>English</b> &middot; <a href="poker-cheat-sheet-ru.html" lang="ru" hreflang="ru">Русский</a> &middot; <a href="poker-cheat-sheet-zh.html" lang="zh" hreflang="zh">中文</a> &middot; <a href="poker-cheat-sheet-de.html" lang="de" hreflang="de">Deutsch</a> &middot; <a href="poker-cheat-sheet-fr.html" lang="fr" hreflang="fr">Français</a></p>
 <p class="noprint"><button class="printbtn" onclick="window.print()">Print or save as PDF</button></p>
 <div class="sheet">
-<section class="wide"><h2>Which hand wins (strongest first)</h2>
+<section class="wide"><h2>Which hand wins</h2>
 <div class="tblwrap"><table class="tbl"><thead><tr><th>Hand</th><th>Example</th><th class="n">How often, 7 cards</th></tr></thead><tbody>
 <tr><td>Royal flush</td><td><span class="cards">A&spades; K&spades; Q&spades; J&spades; T&spades;</span></td><td class="n">0.003%</td></tr>
-<tr><td>Straight flush</td><td><span class="cards"><span class="red">9&hearts;</span> <span class="red">8&hearts;</span> <span class="red">7&hearts;</span> <span class="red">6&hearts;</span> <span class="red">5&hearts;</span></span></td><td class="n">0.028%</td></tr>
-<tr><td>Four of a kind</td><td><span class="cards">Q&spades; <span class="red">Q&hearts;</span> <span class="red">Q&diams;</span> Q&clubs; 7&spades;</span></td><td class="n">0.2%</td></tr>
-<tr><td>Full house</td><td><span class="cards">K&spades; <span class="red">K&hearts;</span> <span class="red">K&diams;</span> 4&clubs; <span class="red">4&hearts;</span></span></td><td class="n">2.6%</td></tr>
+<tr><td>Straight Flush</td><td><span class="cards"><span class="red">9&hearts;</span> <span class="red">8&hearts;</span> <span class="red">7&hearts;</span> <span class="red">6&hearts;</span> <span class="red">5&hearts;</span></span></td><td class="n">0.028%</td></tr>
+<tr><td>Quads</td><td><span class="cards">Q&spades; <span class="red">Q&hearts;</span> <span class="red">Q&diams;</span> Q&clubs; 7&spades;</span></td><td class="n">0.2%</td></tr>
+<tr><td>Full House</td><td><span class="cards">K&spades; <span class="red">K&hearts;</span> <span class="red">K&diams;</span> 4&clubs; <span class="red">4&hearts;</span></span></td><td class="n">2.6%</td></tr>
 <tr><td>Flush</td><td><span class="cards"><span class="red">A&diams;</span> <span class="red">J&diams;</span> <span class="red">8&diams;</span> <span class="red">5&diams;</span> <span class="red">3&diams;</span></span></td><td class="n">3.0%</td></tr>
 <tr><td>Straight</td><td><span class="cards">9&spades; <span class="red">8&diams;</span> <span class="red">7&hearts;</span> 6&clubs; 5&spades;</span></td><td class="n">4.6%</td></tr>
 <tr><td>Three of a kind</td><td><span class="cards">8&spades; <span class="red">8&hearts;</span> <span class="red">8&diams;</span> K&clubs; <span class="red">3&hearts;</span></span></td><td class="n">4.8%</td></tr>
-<tr><td>Two pair</td><td><span class="cards">A&spades; <span class="red">A&hearts;</span> <span class="red">6&diams;</span> 6&clubs; J&spades;</span></td><td class="n">23.5%</td></tr>
+<tr><td>Two Pair</td><td><span class="cards">A&spades; <span class="red">A&hearts;</span> <span class="red">6&diams;</span> 6&clubs; J&spades;</span></td><td class="n">23.5%</td></tr>
 <tr><td>One pair</td><td><span class="cards">T&spades; <span class="red">T&hearts;</span> <span class="red">A&diams;</span> 7&clubs; 2&spades;</span></td><td class="n">43.8%</td></tr>
 <tr><td>High card</td><td><span class="cards"><span class="red">A&hearts;</span> J&spades; <span class="red">9&diams;</span> 6&clubs; <span class="red">3&hearts;</span></span></td><td class="n">17.4%</td></tr>
 </tbody></table></div></section>
@@ -182,18 +191,18 @@
 <tr><td>Flush draw + gutshot</td><td class="n">12</td><td class="n">26%</td><td class="n">45%</td></tr>
 <tr><td>Flush draw + open-ended</td><td class="n">15</td><td class="n">33%</td><td class="n">54%</td></tr>
 </tbody></table></div>
-<p>Quick estimate: outs &times; 2 for one card, &times; 4 for two.</p></section>
+<p>Quick estimate: outs × 2 for one card, × 4 for two.</p></section>
 <section><h2>Is the call worth it?</h2>
-<div class="tblwrap"><table class="tbl"><thead><tr><th>They bet</th><th class="n">You need</th><th class="n">Bluff must work</th></tr></thead><tbody>
-<tr><td>1/4 pot</td><td class="n">17%</td><td class="n">20%</td></tr>
-<tr><td>1/3 pot</td><td class="n">20%</td><td class="n">25%</td></tr>
-<tr><td>1/2 pot</td><td class="n">25%</td><td class="n">33%</td></tr>
-<tr><td>2/3 pot</td><td class="n">29%</td><td class="n">40%</td></tr>
-<tr><td>3/4 pot</td><td class="n">30%</td><td class="n">43%</td></tr>
-<tr><td>Pot</td><td class="n">33%</td><td class="n">50%</td></tr>
-<tr><td>2&times; pot</td><td class="n">40%</td><td class="n">67%</td></tr>
+<div class="tblwrap"><table class="tbl"><thead><tr><th>Bet / pot</th><th class="n">Needed to call</th><th class="n">Bluff must work</th></tr></thead><tbody>
+<tr><td>1/4</td><td class="n">17%</td><td class="n">20%</td></tr>
+<tr><td>1/3</td><td class="n">20%</td><td class="n">25%</td></tr>
+<tr><td>1/2</td><td class="n">25%</td><td class="n">33%</td></tr>
+<tr><td>2/3</td><td class="n">29%</td><td class="n">40%</td></tr>
+<tr><td>3/4</td><td class="n">30%</td><td class="n">43%</td></tr>
+<tr><td>1</td><td class="n">33%</td><td class="n">50%</td></tr>
+<tr><td>2</td><td class="n">40%</td><td class="n">67%</td></tr>
 </tbody></table></div>
-<p>If your chance to win is higher than "You need", the call pays off over time.</p></section>
+<p>If your chance to win is higher than "Needed to call", the call pays off over time.</p></section>
 <section><h2>All in before the flop</h2>
 <div class="tblwrap"><table class="tbl"><thead><tr><th>Hand</th><th class="n">Wins</th><th class="n">Wins</th><th class="n">Against</th></tr></thead><tbody>
 <tr><td><span class="cards">A&spades; <span class="red">A&hearts;</span></span></td><td class="n">81%</td><td class="n">19%</td><td class="n"><span class="cards"><span class="red">K&diams;</span> K&clubs;</span></td></tr>
@@ -211,14 +220,14 @@
 <div class="tblwrap"><table class="tbl"><thead><tr><th>Event</th><th class="n">Chance</th></tr></thead><tbody>
 <tr><td>You are dealt pocket aces</td><td class="n">1 in 221</td></tr>
 <tr><td>You are dealt any pair</td><td class="n">1 in 17</td></tr>
-<tr><td>Your pair flops a third card of its rank</td><td class="n">12%</td></tr>
+<tr><td>A pair finds a third card of its rank on the flop</td><td class="n">12%</td></tr>
 <tr><td>Two different ranks pair up on the flop</td><td class="n">32%</td></tr>
 <tr><td>Two suited cards flop a flush draw</td><td class="n">11%</td></tr>
 <tr><td>You hold jacks and a higher card flops</td><td class="n">57%</td></tr>
 </tbody></table></div></section>
 <section class="wide"><h2>6 beginner mistakes</h2>
-<ul class="mist"><li><span class="big">56%</span><b>Slow-playing aces</b>Against one random hand aces win 85%. Let four players in and it drops to 56%. Raise.</li><li><span class="big">2/3</span><b>Treating ace-king like a made hand</b>Ace-king misses the flop about two times out of three. Strong before the flop, often just a high card after it.</li><li><span class="big">26%</span><b>Playing any ace</b>A weak ace is in trouble against a better one: ace-two wins only 26% against ace-king.</li><li><span class="big">88%</span><b>Paying too much to hit a set</b>A small pair misses the flop 88% of the time. Call only when it is cheap and you can win a big pot.</li><li><span class="big">22%</span><b>Bluffing the whole table</b>A pot-size bluff must work half the time. If each of three players folds 60%, they all fold only 22%.</li><li><span class="big">17%</span><b>Folding to every bet</b>A quarter-pot bet needs only 17% to call. A flush draw gets there on the river 20% of the time.</li></ul>
-<p class="onlyprint">flopvision.app &middot; free poker trainer app for iPhone and Android</p></section>
+<ul class="mist"><li><span class="big">56%</span><b>Slow-playing aces</b>Against one random hand aces win 85%. Let four players in and it drops to 56%. Raise.</li><li><span class="big">2/3</span><b>Treating ace-king like a made hand</b>Ace-king misses the flop about two times out of three. It is strong before the flop, but often just a high card after it.</li><li><span class="big">26%</span><b>Playing any ace</b>A weak ace is in trouble against a better one: ace-two wins only 26% against ace-king.</li><li><span class="big">88%</span><b>Paying too much to hit a set</b>A small pair misses the flop 88% of the time. Call only when the price is small and you can win a big pot.</li><li><span class="big">22%</span><b>Bluffing the whole table</b>A pot-size bluff must work half the time. If each of three players folds 60%, they all fold only 22%.</li><li><span class="big">17%</span><b>Folding to every bet</b>A quarter-pot bet needs only 17% to call. A flush draw gets there on the river 20% of the time.</li></ul>
+<p class="onlyprint">flopvision.app · free poker trainer app for iPhone and Android</p></section>
 </div>
 <h2>FAQ</h2>
 <h3>What should a beginner learn first in poker?</h3>

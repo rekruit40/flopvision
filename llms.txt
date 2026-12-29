@@ -17,7 +17,7 @@
 - Languages: English, Russian, Chinese
 
 ## Learn (free cheat sheets, exact numbers)
-- [Poker cheat sheet for beginners, one page, printable](https://flopvision.app/poker-cheat-sheet.html): hand rankings, draw odds, pot odds, all-in matchups, 6 beginner mistakes
+- [Poker cheat sheet for beginners, one page, printable](https://flopvision.app/poker-cheat-sheet.html): hand rankings, draw odds, pot odds, all-in matchups, 6 beginner mistakes; also in [Russian](https://flopvision.app/poker-cheat-sheet-ru.html), [Chinese](https://flopvision.app/poker-cheat-sheet-zh.html), [German](https://flopvision.app/poker-cheat-sheet-de.html), [French](https://flopvision.app/poker-cheat-sheet-fr.html)
 - [Poker odds chart: outs and the rule of 4 and 2](https://flopvision.app/poker-odds-chart.html)
 - [Pot odds chart: equity needed to call, MDF, bluff math](https://flopvision.app/pot-odds-chart.html)
 - [Preflop equity cheat sheet](https://flopvision.app/preflop-equity-chart.html)
