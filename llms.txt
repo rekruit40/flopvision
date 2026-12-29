@@ -9,6 +9,7 @@
 - GTO viewer: precomputed solver solutions with per-combo action frequencies
 - Trainer: quiz on solver-correct flop decisions
 - Duel (iPhone and Android): play the same 10 hands as a friend via a link, or against the computer at three levels; scored by closeness to GTO, ties broken by time; no chips, no stakes
+- Learn (Android now, iPhone in review): cheat sheet with exact odds, 6 beginner mistakes and a 10-question quiz; free and offline
 - AI features (iPhone and Android; optional, need internet and consent): "Why?" explains a trainer hand (3 a day free); a personal coach reads the Leak Map and plans the week (Pro); describe a hand in words to fill in the analysis (Pro)
 - Leak Map: turns trainer mistakes into weak themes to re-drill
 - Daily streak: daily trainer goal (5 or 10 hands) with a streak counter
